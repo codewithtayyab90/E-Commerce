@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ecommerce</h1>
+        <div class="underline">
+        </div>
+        <div class="btns">
+            <button onclick="getAllProducts()">All</button>
+            <button onclick="getProduct('beauty')">Beauty</button>
+            <button onclick="getProduct('fragrances')">Fragrances</button>
+            <button onclick="getProduct('furniture')">Furniture</button>
+            <button onclick="getProduct('groceries')">Groceries</button>
+            <input type="text" placeholder="Search Item" onkeyup="searchProduct(this.value)">
+        </div>
+        <div class="products">
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
